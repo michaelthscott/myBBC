@@ -1,0 +1,18 @@
+title: "myBBC"
+description: A war diary written in self-defence but never used.
+author: Michael T. H. Scott
+theme: minima
+url: "https://mybbc.michaelthscott.org"
+baseurl: ""
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - .jekyll-cache
+  - .sass-cache
+  - node_modules
+  - .git
+  - functions
+  - deploy-site.sh
+  - serve-site.sh
